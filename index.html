@@ -3,51 +3,157 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vientos | Paraguas</title>
+<title>Vientos | Paraguas y abanicos en Chimbote y Nuevo Chimbote</title>
+<meta name="description" content="Paraguas y abanicos para la garúa y el sol de Chimbote y Nuevo Chimbote. Compra fácil por WhatsApp.">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Helvetica,Arial,sans-serif;background:#fff;color:#111;text-align:center}
-header{background:#111;color:#fff;padding:60px 20px}
-header h1{font-size:3rem;letter-spacing:6px;font-weight:300}
-header p{margin-top:12px;color:#ccc}
-main{max-width:900px;margin:40px auto;padding:0 20px;display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-.card{border:1px solid #111;padding:28px 20px}
-.card h2{font-weight:400;margin-bottom:8px}
-.card p{color:#555;margin-bottom:16px}
-.precio{font-size:1.4rem;color:#111;margin-bottom:16px}
-.btn{display:inline-block;background:#111;color:#fff;padding:12px 22px;text-decoration:none;border:1px solid #111}
-.btn:hover{background:#fff;color:#111}
-footer{background:#111;color:#fff;padding:30px 20px;margin-top:40px}
-footer a{color:#fff}
+body{font-family:Helvetica,Arial,sans-serif;background:#fff;color:#111;line-height:1.5}
+a{color:inherit}
+.aviso{background:#111;color:#fff;text-align:center;font-size:.78rem;letter-spacing:1px;padding:10px}
+.aviso a{font-weight:bold}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 5%;border-bottom:1px solid #ddd;flex-wrap:wrap;gap:10px}
+.logo{font-family:Georgia,"Times New Roman",serif;font-size:1.7rem;letter-spacing:10px;text-decoration:none}
+nav div a{font-size:.75rem;letter-spacing:2px;text-decoration:none;margin-left:22px;text-transform:uppercase}
+.ruta{padding:20px 5% 0;font-size:.7rem;letter-spacing:2px;color:#555;text-transform:uppercase}
+.producto{display:grid;grid-template-columns:1.2fr 1fr;gap:50px;padding:24px 5% 60px;max-width:1200px;margin:0 auto}
+.fotos .grande{background:#f1eee9;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;font-size:7rem;color:#111;overflow:hidden}
+.fotos img{width:100%;height:100%;object-fit:cover}
+.mini{display:flex;gap:10px;margin-top:10px}
+.mini div{width:80px;height:80px;background:#f1eee9;display:flex;align-items:center;justify-content:center;font-size:1.8rem;border:1px solid #ddd;overflow:hidden}
+.mini img{width:100%;height:100%;object-fit:cover}
+.info h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:2rem;line-height:1.2}
+.marca{font-size:.85rem;color:#555;margin:6px 0 16px}
+.precio{font-size:1.3rem;margin-bottom:24px}
+.etq{font-size:.72rem;letter-spacing:2px;text-transform:uppercase;margin:18px 0 8px}
+.opciones{display:flex;gap:10px;flex-wrap:wrap}
+.op{padding:10px 20px;border:1px solid #bbb;background:#fff;cursor:pointer;font-size:.85rem;font-family:inherit}
+.op.activo{border:2px solid #111;font-weight:bold}
+.pedir{display:block;background:#111;color:#fff;text-align:center;text-decoration:none;padding:18px;letter-spacing:3px;font-size:.8rem;margin-top:28px;border:1px solid #111}
+.pedir:hover{background:#fff;color:#111}
+.detalles{margin-top:28px;border-top:1px solid #ddd}
+.detalles p{padding:14px 0;border-bottom:1px solid #ddd;font-size:.9rem;color:#444}
+.coleccion{padding:50px 5% 60px;max-width:1200px;margin:0 auto}
+.coleccion h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;text-align:center;font-size:1.7rem;letter-spacing:3px;margin-bottom:34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:26px}
+.item{text-decoration:none;text-align:center}
+.item .img{background:#f1eee9;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;font-size:4rem;margin-bottom:12px;overflow:hidden}
+.item img{width:100%;height:100%;object-fit:cover}
+.item h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:1.05rem}
+.item p{color:#555;font-size:.9rem}
+.item span{display:inline-block;margin-top:8px;font-size:.7rem;letter-spacing:2px;border-bottom:1px solid #111;text-transform:uppercase}
+.faq{background:#f7f5f2;padding:50px 5%}
+.faq div{max-width:800px;margin:0 auto}
+.faq h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;text-align:center;letter-spacing:3px;margin-bottom:24px}
+details{border-bottom:1px solid #ccc;padding:14px 0}
+summary{cursor:pointer;font-weight:bold;font-size:.95rem}
+details p{margin-top:8px;color:#555;font-size:.9rem}
+footer{background:#111;color:#fff;text-align:center;padding:44px 20px}
+footer .logo{color:#fff;display:block;margin-bottom:12px}
+footer p{color:#bbb;font-size:.85rem;margin:5px 0}
+.flotante{position:fixed;right:16px;bottom:16px;background:#111;color:#fff;padding:14px 22px;text-decoration:none;border:2px solid #fff;border-radius:40px;z-index:9;font-size:.85rem;box-shadow:0 2px 10px rgba(0,0,0,.4)}
+@media(max-width:800px){.producto{grid-template-columns:1fr;gap:26px}nav div a{margin:0 14px 0 0}}
 </style>
 </head>
 <body>
-<header>
-<h1>VIENTOS</h1>
-<p>Paraguas resistentes para la garúa y el sol</p>
-</header>
-<main>
-<div class="card">
-<h2>Clásico Negro</h2>
-<p>Automático, resistente al viento.</p>
-<div class="precio">S/ 35</div>
-<a class="btn" href="https://wa.me/51918681561?text=Hola%20Vientos%2C%20quiero%20comprar%20el%20paraguas%20Cl%C3%A1sico%20Negro">Comprar por WhatsApp</a>
+
+<div class="aviso">Entregas en Chimbote y Nuevo Chimbote | <a href="https://wa.me/51918681561?text=Hola%20Vientos%2C%20quiero%20ver%20el%20cat%C3%A1logo">Pedir por WhatsApp</a></div>
+
+<nav>
+<a class="logo" href="#">VIENTOS</a>
+<div><a href="#coleccion">Paraguas</a><a href="#coleccion">Abanicos</a><a href="#preguntas">Preguntas</a></div>
+</nav>
+
+<div class="ruta">Inicio / Paraguas / Doble Capa Anti-Sol</div>
+
+<div class="producto">
+<div class="fotos">
+<!-- Para poner tu foto: cambia la línea de abajo por <div class="grande"><img src="paraguas1.jpg" alt="Paraguas Doble Capa"></div> -->
+<div class="grande">☂</div>
+<div class="mini"><div>☂</div><div>☂</div><div>☂</div></div>
 </div>
-<div class="card">
-<h2>Blanco Ligero</h2>
-<p>Plegable, ideal para la mochila.</p>
-<div class="precio">S/ 30</div>
-<a class="btn" href="https://wa.me/51918681561?text=Hola%20Vientos%2C%20quiero%20comprar%20el%20paraguas%20Blanco%20Ligero">Comprar por WhatsApp</a>
+
+<div class="info">
+<h1>Paraguas Doble Capa Anti-Sol</h1>
+<div class="marca">Colección Vientos</div>
+<div class="precio">S/ 45.00</div>
+
+<div class="etq">Color: <span id="colorTxt">Negro</span></div>
+<div class="opciones" id="colores">
+<button class="op activo" data-v="Negro">Negro</button>
+<button class="op" data-v="Blanco">Blanco</button>
 </div>
-<div class="card">
-<h2>Doble Capa</h2>
-<p>Grande, negro por fuera y blanco por dentro.</p>
-<div class="precio">S/ 45</div>
-<a class="btn" href="https://wa.me/51918681561?text=Hola%20Vientos%2C%20quiero%20comprar%20el%20paraguas%20Doble%20Capa">Comprar por WhatsApp</a>
+
+<div class="etq">Tamaño: <span id="tamTxt">Mediano</span></div>
+<div class="opciones" id="tamanos">
+<button class="op activo" data-v="Mediano">Mediano</button>
+<button class="op" data-v="Grande">Grande</button>
 </div>
-</main>
+
+<a class="pedir" id="pedir" href="#">PEDIR POR WHATSAPP</a>
+
+<div class="detalles">
+<p>Protege del sol fuerte y de la garúa de Chimbote.</p>
+<p>Resistente al viento, ligero y fácil de llevar.</p>
+<p>Entrega en Chimbote y Nuevo Chimbote. Coordinamos el pago por WhatsApp.</p>
+</div>
+</div>
+</div>
+
+<div class="coleccion" id="coleccion">
+<h2>MÁS DE LA COLECCIÓN</h2>
+<div class="grid">
+<a class="item" href="https://wa.me/51918681561?text=Hola%20Vientos%2C%20quiero%20el%20paraguas%20Cl%C3%A1sico%20Negro">
+<div class="img">☂</div><h3>Paraguas Clásico Negro</h3><p>S/ 35.00</p><span>Pedir</span></a>
+<a class="item" href="https://wa.me/51918681561?text=Hola%20Vientos%2C%20quiero%20el%20paraguas%20Blanco%20Ligero">
+<div class="img">☂</div><h3>Paraguas Blanco Ligero</h3><p>S/ 30.00</p><span>Pedir</span></a>
+<a class="item" href="https://wa.me/51918681561?text=Hola%20Vientos%2C%20quiero%20el%20abanico%20Plegable%20Negro">
+<div class="img">❦</div><h3>Abanico Plegable Negro</h3><p>S/ 8.00</p><span>Pedir</span></a>
+<a class="item" href="https://wa.me/51918681561?text=Hola%20Vientos%2C%20quiero%20el%20abanico%20Blanco%20de%20Encaje">
+<div class="img">❦</div><h3>Abanico Blanco de Encaje</h3><p>S/ 10.00</p><span>Pedir</span></a>
+</div>
+</div>
+
+<div class="faq" id="preguntas">
+<div>
+<h2>PREGUNTAS FRECUENTES</h2>
+<details><summary>¿Cómo compro?</summary><p>Elige el producto y toca "Pedir por WhatsApp". Se abre un chat con tu pedido escrito y coordinamos la entrega y el pago.</p></details>
+<details><summary>¿Entregan en Nuevo Chimbote?</summary><p>Sí, entregamos en Chimbote y Nuevo Chimbote. Escríbenos tu zona y te confirmamos el tiempo.</p></details>
+<details><summary>¿Venden por mayor?</summary><p>Sí, escríbenos por WhatsApp y te damos precio especial por cantidad.</p></details>
+</div>
+</div>
+
 <footer>
-<p>¿Dudas? Escríbenos al <a href="https://wa.me/51918681561">918 681 561</a></p>
+<span class="logo">VIENTOS</span>
+<p>Paraguas y abanicos · Chimbote y Nuevo Chimbote, Áncash</p>
+<p>WhatsApp: <a href="https://wa.me/51918681561">918 681 561</a></p>
 </footer>
+
+<a class="flotante" href="https://wa.me/51918681561?text=Hola%20Vientos%2C%20quiero%20hacer%20un%20pedido">WhatsApp</a>
+
+<script>
+var color="Negro",tam="Mediano";
+var boton=document.getElementById("pedir");
+function actualizar(){
+document.getElementById("colorTxt").textContent=color;
+document.getElementById("tamTxt").textContent=tam;
+var msg="Hola Vientos, quiero el paraguas Doble Capa Anti-Sol, color "+color+", tamaño "+tam;
+boton.href="https://wa.me/51918681561?text="+encodeURIComponent(msg);
+}
+function elegir(id,fn){
+var botones=document.getElementById(id).querySelectorAll(".op");
+botones.forEach(function(b){
+b.addEventListener("click",function(){
+botones.forEach(function(x){x.classList.remove("activo")});
+b.classList.add("activo");
+fn(b.getAttribute("data-v"));
+actualizar();
+});
+});
+}
+elegir("colores",function(v){color=v});
+elegir("tamanos",function(v){tam=v});
+actualizar();
+</script>
+
 </body>
 </html>
